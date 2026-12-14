@@ -8,7 +8,7 @@ function NotFound() {
 
       <div className="not-found-content">
 
-        <Logo size={72} />
+        <Logo variant="full" size={56} />
 
         <div className="not-found-code">
           404

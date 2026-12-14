@@ -37,9 +37,8 @@ function Navbar() {
 
   return (
     <nav className="navbar" aria-label="Main Navigation">
-      <Link to="/" className="navbar-logo" onClick={closeMenu}>
-        <Logo size={28} />
-        FoodBridge
+      <Link to="/" className="navbar-logo" onClick={closeMenu} aria-label="FoodBridge Home">
+        <Logo variant="full" size={32} />
       </Link>
 
       <button

@@ -8,8 +8,10 @@ function Footer() {
         {/* Brand Column */}
         <div className="footer-brand">
           <div className="footer-brand-title">
-            <Logo size={26} />
-            <span>FoodBridge</span>
+            <Logo size={28} />
+            <span>
+              Food<span style={{ color: "#22c55e" }}>Bridge</span>
+            </span>
           </div>
 
           <p className="footer-tagline">
