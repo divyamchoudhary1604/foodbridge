@@ -33,6 +33,8 @@ function Footer() {
         {/* Resources & Management Column */}
         <div className="footer-links">
           <h4>Resources</h4>
+          <Link to="/recipes">Recipe Finder (API)</Link>
+          <Link to="/github">GitHub Viewer (API)</Link>
           <Link to="/cart">Rescue Cart</Link>
           <Link to="/dashboard">Dashboard</Link>
           <Link to="/deliveries">Deliveries Hub</Link>

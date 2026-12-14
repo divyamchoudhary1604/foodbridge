@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import useDebounce from "../hooks/useDebounce";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import { ENV } from "../config/env";
 
 export default function RecipeIdeas() {
   useDocumentTitle("Surplus Food Recipe Ideas");
@@ -22,9 +23,9 @@ export default function RecipeIdeas() {
     setError(null);
 
     try {
-      // Free public REST API for recipes & food preparation
+      // Free public REST API for recipes & food preparation (configured via .env)
       const res = await fetch(
-        `https://www.themealdb.com/api/json/v1/1/search.php?s=${encodeURIComponent(query)}`
+        `${ENV.RECIPE_API_URL}?s=${encodeURIComponent(query)}`
       );
 
       if (!res.ok) {

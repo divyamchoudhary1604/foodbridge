@@ -1,9 +1,10 @@
+import { memo } from "react";
+
 /**
  * DashboardCard – reusable metric card for dashboards.
- * Shows an icon, label, and big numeric value.
- * Optional highlight color variant.
+ * Wrapped in React.memo to prevent unnecessary re-renders when props are unchanged.
  */
-export default function DashboardCard({ icon, label, value, highlight = "", sublabel = "" }) {
+function DashboardCard({ icon, label, value, highlight = "", sublabel = "" }) {
   return (
     <div className={`metric-card ${highlight}`}>
       <div className="metric-icon">{icon}</div>
@@ -15,3 +16,5 @@ export default function DashboardCard({ icon, label, value, highlight = "", subl
     </div>
   );
 }
+
+export default memo(DashboardCard);

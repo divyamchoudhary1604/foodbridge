@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { Link } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { addToCart } from "../redux/cartSlice";
@@ -87,4 +88,4 @@ function FoodCard({ food }) {
   );
 }
 
-export default FoodCard;
+export default memo(FoodCard);

@@ -1,10 +1,11 @@
+import { memo } from "react";
 import { STATUS_COLORS } from "../utils/donationHelpers";
 
 /**
  * DonationStatusBadge – colored pill badge for donation lifecycle status.
- * Reads color rules from the shared STATUS_COLORS map.
+ * Wrapped in React.memo so list rows only re-render when status or size changes.
  */
-export default function DonationStatusBadge({ status, size = "normal" }) {
+function DonationStatusBadge({ status, size = "normal" }) {
   const colors = STATUS_COLORS[status] || {
     bg: "#f3f4f6",
     color: "#374151",
@@ -33,3 +34,5 @@ export default function DonationStatusBadge({ status, size = "normal" }) {
     </span>
   );
 }
+
+export default memo(DonationStatusBadge);
